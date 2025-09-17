@@ -1,0 +1,16 @@
+.vertical-bar {
+    width: 50px;
+    background-color: #3498db;
+    color: white;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+.vertical-bar div {
+    padding: 15px;
+    cursor: pointer;
+}
+
+.vertical-bar div:hover {
+    background-color: #2980b9;
+}

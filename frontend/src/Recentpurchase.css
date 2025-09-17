@@ -1,0 +1,97 @@
+.recentpurchase-container {
+    font-family: Arial, sans-serif;
+    margin: 0 auto;
+  
+    background-color: #f4f6f9;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Add shadow for aesthetics */
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 30px;
+    
+}
+
+.header h1 {
+    color: #eae5e5;
+    font-size: 28px; /* Slightly larger for better visibility */
+    margin: 0;
+}
+
+.main-content {
+    overflow-x: auto; /* Allows horizontal scroll on small screens */
+    margin-top: 30px;
+}
+
+.purchased-table {
+    width: 100%; /* Ensure full width */
+    border-collapse: collapse;
+    border: 1px solid #ddd; /* Unified border for cleaner look */
+    background-color: white; /* Consistent background for the table */
+}
+
+.purchased-table th, 
+.purchased-table td {
+    padding: 12px;
+    text-align: left;
+    border: 1px solid #ddd;
+}
+
+.purchased-table th {
+    background-color: #152d46;
+    color: white;
+    font-weight: bold;
+    text-transform: uppercase; /* Standardized header text */
+}
+
+.purchased-table tr:nth-child(even) {
+    background-color: #f2f2f2; /* Light gray for even rows */
+}
+
+.purchased-table tr:hover {
+    background-color: #e6f7ff; /* Light blue on hover for better UX */
+}
+
+.purchased-table td {
+    font-size: 16px;
+    color: #333;
+}
+
+@media (max-width: 768px) {
+    .purchased-table th, 
+    .purchased-table td {
+        padding: 10px;
+        font-size: 14px; /* Adjust for smaller screens */
+    }
+}
+.recent-purchase-search {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin: 20px;
+  }
+  
+  .recent-purchase-search-input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    width: 300px;
+  }
+  
+  .recent-purchase-search-button {
+    padding: 10px 20px;
+    background-color: #25374b;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+  }
+  
+  .recent-purchase-search-button:hover {
+    background-color: #0056b3;
+  }
+  

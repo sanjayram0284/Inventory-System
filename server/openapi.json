@@ -1,0 +1,65 @@
+{
+    "openapi": "3.0.0",
+    "info": {
+      "title": "Inventory API",
+      "version": "1.0.0",
+      "description": "API for managing inventory items"
+    },
+    "paths": {
+      "/items": {
+        "post": {
+          "summary": "Add a new item",
+          "description": "Adds a new inventory item to the database",
+          "requestBody": {
+            "required": true,
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "itemName": { "type": "string" },
+                    "quantity": { "type": "integer" },
+                    "price": { "type": "integer" },
+                    "dateOfArrival": { "type": "string", "format": "date" }
+                  },
+                  "required": ["itemName", "quantity", "price", "dateOfArrival"]
+                }
+              }
+            }
+          },
+          "responses": {
+            "201": { "description": "Item added successfully" },
+            "500": { "description": "Error adding item" }
+          }
+        },
+        "get": {
+          "summary": "Fetch all items",
+          "description": "Retrieve all inventory items from MongoDB",
+          "responses": {
+            "200": {
+              "description": "List of items",
+              "content": {
+                "application/json": {
+                  "schema": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "_id": { "type": "string" },
+                        "itemName": { "type": "string" },
+                        "quantity": { "type": "integer" },
+                        "price": { "type": "integer" },
+                        "dateOfArrival": { "type": "string", "format": "date" }
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "500": { "description": "Error fetching items" }
+          }
+        }
+      }
+    }
+  }
+  

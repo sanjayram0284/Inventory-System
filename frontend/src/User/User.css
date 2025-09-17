@@ -1,0 +1,160 @@
+/* User.css */
+
+.user-container {
+  font-family: 'Arial', sans-serif;
+  background: linear-gradient(135deg, #c7cddb, #e0e5ec); /* Gradient background */
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.user-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(135deg, #0c0924, #1d1a40); /* Gradient background */
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2); /* Deeper shadow */
+}
+
+.user-content h1 {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #ffffff;
+  margin-left: 40%;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3); /* Text shadow */
+}
+
+.user-content a {
+  color: #ffffff;
+  font-size: 2rem;
+  transition: color 0.3s, transform 0.3s;
+}
+
+.user-content a:hover {
+  color: #1d3d8f;
+  transform: scale(1.1); /* Slight zoom on hover */
+}
+
+.user-sections {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 30px;
+  gap: 20px; /* Add gap between sections */
+}
+
+.user-section {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2); /* Deeper shadow */
+  width: 48%;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.user-section:hover {
+  transform: translateY(-5px); /* Lift effect on hover */
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.3); /* Enhanced shadow on hover */
+}
+
+.user-section h2 {
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+  color: #333;
+  text-align: center;
+  text-transform: uppercase; /* Uppercase heading */
+  letter-spacing: 1px; /* Spacing between letters */
+}
+
+.user-stock-table,
+.user-sold-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.user-stock-table th,
+.user-sold-table th {
+  background: linear-gradient(135deg, #3f5efb, #1d3d8f); /* Gradient for headers */
+  color: #fff;
+  padding: 12px;
+  text-align: left;
+  font-weight: bold;
+  text-transform: uppercase; /* Uppercase headers */
+}
+
+.user-stock-table td,
+.user-sold-table td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #f1f1f1;
+  transition: background-color 0.3s;
+}
+
+.user-stock-table tr:nth-child(even),
+.user-sold-table tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.user-stock-table tr:hover,
+.user-sold-table tr:hover {
+  background-color: #e0e5ec; /* Hover effect for rows */
+}
+
+.user-section .icon {
+  font-size: 2rem;
+  color: #3f5efb;
+  margin-left: 10px;
+  transition: transform 0.3s, color 0.3s;
+}
+
+.user-section .icon:hover {
+  transform: scale(1.2);
+  color: #1d3d8f;
+}
+
+.user-section input[type="text"] {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+  box-sizing: border-box;
+  background-color: #f9f9f9;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.user-section input[type="text"]:focus {
+  outline: none;
+  border-color: #3f5efb;
+  background-color: #fff;
+  box-shadow: 0 0 8px rgba(63, 94, 251, 0.3); /* Glow effect on focus */
+}
+
+.user-section input[type="text"]:hover {
+  border-color: #1d3d8f;
+}
+
+.user-section label {
+  font-size: 1rem;
+  color: #333;
+  margin-bottom: 5px;
+  display: block;
+  font-weight: bold;
+}
+
+/* Add a subtle animation for the container */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.user-container {
+  animation: fadeIn 0.8s ease-out; /* Fade-in animation */
+}

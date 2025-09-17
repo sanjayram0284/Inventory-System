@@ -1,0 +1,132 @@
+/* Userinfo.css */
+.Userinfo-container {
+    font-family: Arial, sans-serif;
+    /* background-color: #f8f9fb;
+     */
+     background-color: #c5c7cc;  /* Subtle grey background */
+
+    padding: 20px;
+}
+
+.Userinfo-header {
+    background-color: #142547;
+    color: white; /* Change text color to white */
+    padding: 10px 20px;
+    text-align: center;
+}
+
+.Userinfo-header-box {
+    margin: 0;
+    background-color: #142547;
+    color: white; /* Change text color to white */
+}
+
+.Userinfo-section {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.Userinfo-big {
+    width: 60%;
+    background-color: white;
+    padding: 20px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.Userinfo-support-container {
+    width: 35%;
+    background-color: white;
+    padding: 20px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.Userinfo-header-box {
+    background-color: #142547;
+    padding: 10px;
+    text-align: center;
+    margin-bottom: 20px;
+    color: white; /* Change text color to white */
+}
+
+.Userinfo-content {
+    display: flex;
+}
+
+.Userinfo-profile-picture {
+    flex: 1;
+    padding-right: 20px;
+    background-color: #c5c7cc;  /* Subtle grey background */
+  border-radius: 50%;
+}
+
+.Userinfo-profile-picture img {
+    width: 100%;
+    border-radius: 50%;
+}
+
+.Userinfo-details {
+    flex: 2;
+}
+
+.Userinfo-item {
+    margin-bottom: 10px;
+}
+
+.Userinfo-item h3 {
+    margin: 0;
+    font-weight: bold;
+    color: #142547; /* Keep the color of subheadings as is */
+}
+
+.Userinfo-item p {
+    margin: 5px 0 0;
+}
+
+.Userinfo-support-content {
+    margin-top: 20px;
+}
+
+.Userinfo-contact-details {
+    margin-bottom: 20px;
+}
+
+.Userinfo-contact-item {
+    margin-bottom: 10px;
+}
+
+.Userinfo-grievance h3 {
+    font-weight: bold;
+    color: #142547; /* Keep the color of subheadings as is */
+}
+
+.Userinfo-form-group {
+    margin-bottom: 15px;
+}
+
+.Userinfo-form-group label {
+    display: block;
+    margin-bottom: 5px;
+    color: #142547; /* Ensure label text is visible */
+}
+
+.Userinfo-form-group textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #fffcfc;
+    border-radius: 5px;
+}
+
+.Userinfo-submit-btn {
+    background-color: #0073e6;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100%;
+}
+
+.Userinfo-submit-btn:hover {
+    background-color: #005bb5;
+}

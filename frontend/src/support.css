@@ -1,0 +1,144 @@
+/* Support Container */
+.support-container {
+    font-family: Arial, sans-serif;
+    background-color: #c5c7cc;  /* Subtle grey background */
+
+    /* padding: 20px; */
+    border-radius: 8px;
+  }
+  
+  /* Header */
+  .header {
+    text-align: center;
+    margin-bottom: 30px;
+    width: 100%;
+  }
+  
+  .header h1 {
+    color: #eeebeb;
+    font-size: 36px;
+    font-weight: bold;
+  }
+  
+  /* Support content */
+  .support-content {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  /* Contact Details Section */
+  .contact-details {
+    margin-bottom: 30px;
+  }
+  
+  .contact-details h2 {
+    color: #333;
+    font-size: 24px;
+    margin-bottom: 15px;
+  }
+  
+  .contact-item {
+    margin-bottom: 20px;
+  }
+  
+  .contact-item h3 {
+    font-size: 18px;
+    font-weight: bold;
+    color: #333;
+  }
+  
+  .contact-item p {
+    font-size: 16px;
+    color: #555;
+  }
+  
+  /* Grievance Section */
+  .grievance {
+    margin-top: 20px;
+  }
+  
+  .grievance h2 {
+    color: #333;
+    font-size: 24px;
+    margin-bottom: 15px;
+  }
+  
+  .grievance p {
+    font-size: 16px;
+    color: #555;
+    margin-bottom: 20px;
+  }
+  
+  .form-group {
+    margin-bottom: 15px;
+  }
+  
+  .form-group label {
+    display: block;
+    font-size: 16px;
+    color: #333;
+    margin-bottom: 5px;
+  }
+  
+  .form-group textarea {
+    width: 100%;
+    padding: 10px;
+    font-size: 14px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    resize: vertical;
+  }
+  
+  .submit-btn {
+    background-color: #152d46;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+  }
+  
+  .submit-btn:hover {
+    background-color: #0056b3;
+  }
+  
+  /* Responsive Design */
+  @media (max-width: 768px) {
+    .support-container {
+      width: 90%;
+    }
+  
+    .header h1 {
+      font-size: 28px;
+    }
+  
+    .support-content {
+      padding: 15px;
+    }
+  
+    .contact-details h2,
+    .grievance h2 {
+      font-size: 20px;
+    }
+  
+    .contact-item h3,
+    .grievance p {
+      font-size: 14px;
+    }
+  
+    .form-group label {
+      font-size: 14px;
+    }
+  
+    .form-group textarea {
+      font-size: 12px;
+    }
+  
+    .submit-btn {
+      font-size: 14px;
+    }
+  }
+  

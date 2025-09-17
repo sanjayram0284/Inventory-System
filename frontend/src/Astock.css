@@ -1,0 +1,169 @@
+.astock-container {
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f9;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.header h1 {
+  color: #333;
+  font-size: 2.5rem;
+  font-weight: bold;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+  animation: fadeInDown 0.8s ease-in-out;
+}
+
+.main-content {
+  overflow-x: auto;
+  margin-top: 20px;
+}
+
+.stock-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  animation: fadeInUp 0.8s ease-in-out;
+}
+
+.stock-table th,
+.stock-table td {
+  padding: 15px;
+  text-align: left;
+  border: 1px solid #ddd;
+  white-space: nowrap;
+}
+
+.stock-table th {
+  background: linear-gradient(135deg, #152d46, #1a2f5a); /* Gradient header */
+  color: white;
+  font-weight: bold;
+  font-size: 1.1rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.stock-table tr:nth-child(even) {
+  background-color: #f8f9fb; /* Lighter background for even rows */
+}
+
+.stock-table tr:hover {
+  background-color: #e9ecef; /* Hover effect for rows */
+  transition: background-color 0.3s ease;
+}
+
+.stock-table td {
+  font-size: 16px;
+  color: #333;
+}
+
+.astock-search {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin: 20px;
+  animation: fadeInUp 0.8s ease-in-out;
+}
+
+.astock-search-input {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+  width: 300px;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.astock-search-input:focus {
+  border-color: #1a83ff;
+  box-shadow: 0 0 8px rgba(26, 131, 255, 0.3); /* Glow effect on focus */
+}
+
+.astock-search-button {
+  padding: 12px 24px;
+  background: linear-gradient(135deg, #25374b, #1a2f5a); /* Gradient button */
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.astock-search-button:hover {
+  background: linear-gradient(135deg, #1a2f5a, #152d46); /* Darker gradient on hover */
+  transform: translateY(-2px); /* Lift effect */
+}
+
+.astock-search-button:active {
+  transform: translateY(0); /* Reset on click */
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+      opacity: 0;
+  }
+  to {
+      opacity: 1;
+  }
+}
+
+@keyframes fadeInDown {
+  from {
+      opacity: 0;
+      transform: translateY(-20px);
+  }
+  to {
+      opacity: 1;
+      transform: translateY(0);
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+      opacity: 0;
+      transform: translateY(20px);
+  }
+  to {
+      opacity: 1;
+      transform: translateY(0);
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .header h1 {
+      font-size: 2rem; /* Smaller header text for mobile */
+  }
+
+  .stock-table th,
+  .stock-table td {
+      padding: 12px;
+      font-size: 14px;
+  }
+
+  .astock-search {
+      flex-direction: column;
+      gap: 15px;
+  }
+
+  .astock-search-input {
+      width: 100%;
+  }
+
+  .astock-search-button {
+      width: 100%;
+  }
+}

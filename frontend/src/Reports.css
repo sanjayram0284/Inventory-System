@@ -1,0 +1,106 @@
+/* Reports.css */
+.reports-container {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    background-color: #f4f6f9;
+  }
+  
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+  }
+  
+  .app-nav {
+    background-color: #004d99;
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 5px;
+  }
+  
+  h1 {
+    color: #333;
+    font-size: 2rem;
+  }
+  
+  .report-section {
+    display: flex;
+    justify-content: space-between;
+  }
+  
+  .report-box {
+    background-color: #fff;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 48%;
+  }
+  
+  .report-box h3 {
+    color: #333;
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+  }
+  
+  .chart-container {
+    background-color: #fafafa;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  }
+  
+  /* Sidebar styling when active */
+  .reports-container.sidebar-active .sidebar {
+    transform: translateX(0);
+  }
+  
+  .reports-container .sidebar {
+    background-color: #333;
+    color: #fff;
+    position: fixed;
+    left: -250px;
+    top: 0;
+    width: 250px;
+    height: 100%;
+    transition: transform 0.3s ease-in-out;
+  }
+  
+  .reports-container.sidebar-active .sidebar {
+    transform: translateX(0);
+  }
+  
+  .sidebar .sidebar-header {
+    padding: 20px;
+    background-color: #222;
+    font-size: 1.2rem;
+    text-align: center;
+  }
+  
+  .sidebar .sidebar-menu {
+    list-style-type: none;
+    padding: 0;
+  }
+  
+  .sidebar .sidebar-menu li {
+    padding: 15px;
+    text-align: center;
+  }
+  
+  .sidebar .sidebar-menu li:hover {
+    background-color: #444;
+    cursor: pointer;
+  }
+  
+  @media (max-width: 768px) {
+    .report-section {
+      flex-direction: column;
+      align-items: center;
+    }
+  
+    .report-box {
+      width: 90%;
+      margin-bottom: 20px;
+    }
+  }
+  
